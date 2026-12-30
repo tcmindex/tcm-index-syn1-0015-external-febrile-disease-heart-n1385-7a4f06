@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0015_外感热病__累及心_N1385",
+  "domain": "Syndrome",
+  "sample_size_N": 1385,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "基于计量学的【外感热病—累及心】1385例证候辨治规律横向统计综述",
+      "seo_description": "本专题基于1385例外感热病累及心证候数据，运用证候演化网络与计量学方法横向统计。核心症状为高热不退（27.5%）、神昏谵语（8.7%）；高频方剂清瘟败毒饮（28.4%）、清营汤（28.1%）；核心药材连翘67.1%、黄芩60.4%；针灸大椎93.9%、曲池87.4%。证候传变以热盛动风证（10.4%）居首，为临床辨治提供循证依据。",
+      "seo_keywords": [
+        "外感热病累及心",
+        "证候计量学",
+        "清瘟败毒饮配伍规律",
+        "热盛动风证传变",
+        "中医证候演化网络",
+        "1385例证候统计",
+        "清营汤临床应用",
+        "外感热病针灸取穴"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的外感热病累及心类1385个证候辨治规律横向统计综述",
+      "summary": "本研究纳入1385例外感热病累及心证候病例，通过多维正交分组与计量学方法系统分析其辨治规律。症状学显示高热不退（27.5%）与神昏谵语（8.7%）为核心表现；方剂以清瘟败毒饮（28.4%）、清营汤（28.1%）、犀角地黄汤（18.1%）为主；药材连翘（67.1%）、黄芩（60.4%）、黄连（56.2%）使用频率最高；证候传变以热盛动风证（10.4%）、热毒内陷心包证（7.1%）为主要方向；针灸取穴以大椎（93.9%）、曲池（87.4%）为核心。研究结果为外感热病心系证候的标准化诊疗提供了数据支撑。",
+      "methodology_note": "采用病证大类×累及脏腑多维正交分组策略，对1385例证候数据进行频次统计、占比分析及配伍网络构建。运用计量学方法量化症状、方剂、药材、腧穴及证候传变靶向的出现频率，揭示外感热病累及心的核心辨治要素与演化规律。"
+    },
+    "zh-TW": {
+      "seo_title": "基於計量學的【外感熱病—累及心】1385例證候辨治規律橫向統計綜述",
+      "seo_description": "本專題基於1385例外感熱病累及心證候資料，運用證候演化網路與計量學方法橫向統計。核心症狀為高熱不退（27.5%）、神昏譫語（8.7%）；高頻方劑清瘟敗毒飲（28.4%）、清營湯（28.1%）；核心藥材連翹67.1%、黃芩60.4%；針灸大椎93.9%、曲池87.4%。證候傳變以熱盛動風證（10.4%）居首，為臨床辨治提供循證依據。",
+      "seo_keywords": [
+        "外感熱病累及心",
+        "證候計量學",
+        "清瘟敗毒飲配伍規律",
+        "熱盛動風證傳變",
+        "中醫證候演化網路",
+        "1385例證候統計",
+        "清營湯臨床應用",
+        "外感熱病針灸取穴"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的外感熱病累及心類1385個證候辨治規律橫向統計綜述",
+      "summary": "本研究納入1385例外感熱病累及心證候病例，透過多維正交分組與計量學方法系統分析其辨治規律。症狀學顯示高熱不退（27.5%）與神昏譫語（8.7%）為核心表現；方劑以清瘟敗毒飲（28.4%）、清營湯（28.1%）、犀角地黃湯（18.1%）為主；藥材連翹（67.1%）、黃芩（60.4%）、黃連（56.2%）使用頻率最高；證候傳變以熱盛動風證（10.4%）、熱毒內陷心包證（7.1%）為主要方向；針灸取穴以大椎（93.9%）、曲池（87.4%）為核心。研究結果為外感熱病心繫證候的標準化診療提供了資料支撐。",
+      "methodology_note": "採用病證大類×累及臟腑多維正交分組策略，對1385例證候資料進行頻次統計、佔比分析及配伍網路構建。運用計量學方法量化症狀、方劑、藥材、腧穴及證候傳變靶向的出現頻率，揭示外感熱病累及心的核心辨治要素與演化規律。"
+    },
+    "en": {
+      "seo_title": "External Febrile Disease-Heart: 1385 Syndrome Statistical Review",
+      "seo_description": "1385 external febrile disease-heart cases: high fever 27.5%, delirium 8.7%; top formulas Qingwen Baidu Yin 28.4%, Qingying Tang 28.1%; herb Forsythia 67.1%.",
+      "seo_keywords": [
+        "external febrile disease heart syndrome",
+        "TCM syndrome metrology",
+        "Qingwen Baidu Yin formula pattern",
+        "heat stirring wind syndrome",
+        "syndrome evolution network",
+        "1385 syndrome statistical analysis",
+        "Qingying Tang clinical application",
+        "external heat acupuncture points"
+      ],
+      "paper_title": "Horizontal Statistical Review of 1385 Syndrome Differentiation and Treatment Patterns in External Febrile Disease Involving the Heart Based on TCM Syndrome Evolution Network and Metrology",
+      "summary": "This study systematically analyzed 1385 cases of external febrile disease involving the heart using multi-dimensional orthogonal grouping and metrological methods within the framework of TCM syndrome evolution networks. Symptom frequency analysis revealed persistent high fever (27.5%) and delirium with restlessness (8.7%) as the most prevalent clinical presentations, followed by irritability (4.7%) and high fever with thirst (4.4%). Formula analysis identified Qingwen Baidu Yin (28.4%), Qingying Tang (28.1%), and Xijiao Dihuang Tang (18.1%) as the three most frequently prescribed formulas. Among individual herbs, Forsythia (67.1%), Scutellaria (60.4%), and Coptis (56.2%) demonstrated the highest usage rates, reflecting the heat-clearing and toxin-resolving therapeutic principle. Syndrome transmission analysis showed progression predominantly toward heat-stirring wind syndrome (10.4%) and heat toxin invading the pericardium (7.1%). Acupuncture point analysis highlighted Dazhui (GV14, 93.9%), Quchi (LI11, 87.4%), and Hegu (LI4, 65.8%) as core acupoints. These findings provide quantitative evidence for standardized clinical decision-making in external febrile disease with cardiac involvement.",
+      "methodology_note": "A multi-dimensional orthogonal grouping strategy based on disease category cross-referenced with affected organ systems was systematically applied to 1385 syndrome cases. Frequency statistics, proportion analysis, and compatibility network construction were performed to quantify occurrence rates of symptoms, formulas, individual herbs, acupuncture points, and syndrome transmission targets. Advanced metrological methods were employed to reveal core diagnostic elements, prescription patterns, and evolutionary trajectories of external febrile disease involving the heart, providing a quantitative foundation for evidence-based TCM clinical practice."
+    },
+    "ja": {
+      "seo_title": "外感熱病・心累及証候1385例の計量学的統計総説と配伍規律",
+      "seo_description": "本特集は1385例の外感熱病・心累及証候データを証候進化ネットワークと計量学手法により横断統計。主要症状は高熱不退（27.5%）、神昏譫語（8.7%）；高頻方剤は清瘟敗毒飲（28.4%）、清営湯（28.1%）；核心薬材は連翹（67.1%）、黄苓（60.4%）；針灸は大椎（93.9%）、曲池（87.4%）が最多。証候伝変は熱盛動風証（10.4%）が首位。",
+      "seo_keywords": [
+        "外感熱病心累及",
+        "証候計量学",
+        "清瘟敗毒飲配伍規律",
+        "熱盛動風証伝変",
+        "中医証候進化ネットワーク",
+        "1385例証候統計",
+        "清営湯臨床応用",
+        "外感熱病針灸取穴"
+      ],
+      "paper_title": "中医証候進化ネットワークと計量学に基づく外感熱病・心累及類1385証候の弁証論治規律に関する横断統計総説",
+      "summary": "本研究は1385例の外感熱病・心累及証候症例を対象に、多次元直交グループ化と計量学手法を用いて弁証論治規律を体系的に分析した。症状面では高熱不退（27.5%）と神昏譫語（8.7%）が核心的表现であり、方剤では清瘟敗毒飲（28.4%）、清営湯（28.1%）、犀角地黄湯（18.1%）が主要処方であった。薬材では連翹（67.1%）、黄苓（60.4%）、黄連（56.2%）の使用頻度が最も高く、証候伝変は熱盛動風証（10.4%）、熱毒内陥心包証（7.1%）が主要方向を示した。針灸取穴は大椎（93.9%）、曲池（87.4%）が核心であり、外感熱病の心系証候に対する標準化診療にデータに基づく根拠を提供する。",
+      "methodology_note": "病証大類×累及臓腑の多次元直交グループ化戦略を用い、1385例の証候データに対して頻度統計、占比分析、配伍ネットワーク構築を実施。計量学手法により症状、方剤、薬材、経穴、証候伝変ターゲットの出現頻度を定量化し、外感熱病・心累及の核心弁治要素と進化規律を明らかにした。"
+    },
+    "fr": {
+      "seo_title": "Maladie fébrile externe-Cœur : revue statistique 1385 syndromes",
+      "seo_description": "1385 cas de maladie fébrile externe-cœur analysés : fièvre 27,5 %, délire 8,7 % ; formules Qingwen Baidu Yin 28,4 %, Qingying Tang 28,1 % ; Forsythia 67,1 %.",
+      "seo_keywords": [
+        "maladie fébrile externe cœur",
+        "syndrome métrologie MTC",
+        "Qingwen Baidu Yin formule",
+        "syndrome vent agitation chaleur",
+        "réseau évolution syndrome",
+        "1385 syndromes analyse statistique",
+        "Qingying Tang application clinique",
+        "acupuncture maladie fébrile externe"
+      ],
+      "paper_title": "Revue statistique horizontale des 1385 schémas de différenciation et traitement des syndromes de maladie fébrile externe touchant le cœur, fondée sur le réseau d'évolution des syndromes et la métrologie de la MTC",
+      "summary": "Cette étude a analysé systématiquement 1385 cas de maladie fébrile externe touchant le cœur à l'aide de méthodes de groupement orthogonal multidimensionnel et de métrologie, dans le cadre du réseau d'évolution des syndromes de la médecine traditionnelle chinoise. L'analyse des symptômes a révélé que la fièvre élevée persistante (27,5 %) et le délire avec agitation (8,7 %) étaient les présentations cliniques les plus fréquentes. L'analyse des formules a identifié Qingwen Baidu Yin (28,4 %), Qingying Tang (28,1 %) et Xijiao Dihuang Tang (18,1 %) comme les trois prescriptions les plus utilisées. Parmi les plantes individuelles, Forsythia (67,1 %), Scutellaria (60,4 %) et Coptis (56,2 %) ont montré les taux d'utilisation les plus élevés, reflétant le principe thérapeutique de clarification de la chaleur et de résolution des toxines. L'analyse de la transmission des syndromes a montré une progression principalement vers le syndrome de vent agité par la chaleur (10,4 %) et le syndrome de toxine thermique envahissant le péricarde (7,1 %). L'analyse des points d'acupuncture a mis en évidence Dazhui (GV14, 93,9 %), Quchi (LI11, 87,4 %) et Hegu (LI4, 65,8 %) comme points centraux. Ces résultats fournissent des preuves quantitatives pour la prise de décision clinique standardisée dans la maladie fébrile externe avec atteinte cardiaque.",
+      "methodology_note": "Une stratégie de groupement orthogonal multidimensionnel fondée sur la catégorie de maladie croisée avec les systèmes organiques touchés a été appliquée à 1385 cas de syndromes. Des statistiques de fréquence, des analyses de proportion et la construction de réseaux de compatibilité ont été réalisées pour quantifier les taux d'occurrence des symptômes, formules, plantes, points d'acupuncture et cibles de transmission des syndromes. Des méthodes métrologiques avancées ont été employées pour révéler les éléments diagnostiques centraux, les schémas de prescription et les trajectoires évolutives de la maladie fébrile externe touchant le cœur."
+    },
+    "es": {
+      "seo_title": "Enfermedad febril externa-Corazón: análisis estadístico 1385",
+      "seo_description": "1385 casos de enfermedad febril externa-corazón: fiebre 27,5 %, delirio 8,7 %; fórmulas Qingwen Baidu Yin 28,4 %, Qingying Tang 28,1 %; Forsythia 67,1 %.",
+      "seo_keywords": [
+        "enfermedad febril externa corazón",
+        "síndrome metrología MTC",
+        "Qingwen Baidu Yin fórmula",
+        "síndrome viento agitación calor",
+        "red evolución síndrome",
+        "1385 síndromes análisis estadístico",
+        "Qingying Tang aplicación clínica",
+        "acupuntura enfermedad febril externa"
+      ],
+      "paper_title": "Revisión estadística horizontal de 1385 patrones de diferenciación y tratamiento de síndromes de enfermedad febril externa que afectan al corazón, basada en la red de evolución de síndromes y la metrología de la MTC",
+      "summary": "Este estudio analizó sistemáticamente 1385 casos de enfermedad febril externa que afectan al corazón utilizando métodos de agrupación ortogonal multidimensional y metrología, dentro del marco de la red de evolución de síndromes de la medicina tradicional china. El análisis de síntomas reveló que la fiebre alta persistente (27,5 %) y el delirio con agitación (8,7 %) fueron las presentaciones clínicas más frecuentes. El análisis de fórmulas identificó Qingwen Baidu Yin (28,4 %), Qingying Tang (28,1 %) y Xijiao Dihuang Tang (18,1 %) como las tres prescripciones más utilizadas. Entre las plantas individuales, Forsythia (67,1 %), Scutellaria (60,4 %) y Coptis (56,2 %) mostraron las tasas de uso más altas, reflejando el principio terapéutico de clarificar el calor y resolver toxinas. El análisis de transmisión de síndromes mostró una progresión principalmente hacia el síndrome de viento agitado por calor (10,4 %) y el síndrome de toxina térmica que invade el pericardio (7,1 %). El análisis de puntos de acupuntura destacó Dazhui (GV14, 93,9 %), Quchi (LI11, 87,4 %) y Hegu (LI4, 65,8 %) como puntos centrales. Estos hallazgos proporcionan evidencia cuantitativa para la toma de decisiones clínicas estandarizadas en la enfermedad febril externa con afectación cardíaca.",
+      "methodology_note": "Se aplicó una estrategia de agrupación ortogonal multidimensional basada en la categoría de enfermedad cruzada con los sistemas orgánicos afectados a 1385 casos de síndromes. Se realizaron estadísticas de frecuencia, análisis de proporción y construcción de redes de compatibilidad para cuantificar las tasas de ocurrencia de síntomas, fórmulas, plantas, puntos de acupuntura y objetivos de transmisión de síndromes. Se emplearon métodos metrologógicos avanzados para revelar los elementos diagnósticos centrales, los patrones de prescripción y las trayectorias evolutivas de la enfermedad febril externa que afecta al corazón."
+    }
+  }
+}

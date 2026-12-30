@@ -1,0 +1,354 @@
+{
+  "domain": "Syndrome",
+  "folder_name": "Syn1_0015_外感热病__累及心_N1385",
+  "dimension": "病证大类×累及脏腑",
+  "draft_title": "基于中医证候演化网络与计量学的【外感热病—累及心】类1385个证候辨治规律横向统计综述",
+  "sample_size_N": 1385,
+  "top_core_symptoms": [
+    {
+      "symptom": "高热不退",
+      "freq": 381,
+      "pct": 27.5
+    },
+    {
+      "symptom": "神昏谵语",
+      "freq": 120,
+      "pct": 8.7
+    },
+    {
+      "symptom": "烦躁不安",
+      "freq": 65,
+      "pct": 4.7
+    },
+    {
+      "symptom": "高热烦渴",
+      "freq": 61,
+      "pct": 4.4
+    },
+    {
+      "symptom": "口渴喜冷饮",
+      "freq": 48,
+      "pct": 3.5
+    },
+    {
+      "symptom": "咽喉红肿疼痛",
+      "freq": 44,
+      "pct": 3.2
+    },
+    {
+      "symptom": "口干咽燥，渴喜冷饮",
+      "freq": 41,
+      "pct": 3.0
+    },
+    {
+      "symptom": "心烦不寐",
+      "freq": 40,
+      "pct": 2.9
+    },
+    {
+      "symptom": "目赤肿痛",
+      "freq": 38,
+      "pct": 2.7
+    },
+    {
+      "symptom": "大便秘结或热结旁流",
+      "freq": 36,
+      "pct": 2.6
+    },
+    {
+      "symptom": "口渴引饮",
+      "freq": 36,
+      "pct": 2.6
+    },
+    {
+      "symptom": "高热不退或身热夜甚",
+      "freq": 35,
+      "pct": 2.5
+    }
+  ],
+  "top_formulas": [
+    {
+      "formula": "清瘟败毒饮",
+      "freq": 394,
+      "pct": 28.4
+    },
+    {
+      "formula": "清营汤",
+      "freq": 389,
+      "pct": 28.1
+    },
+    {
+      "formula": "犀角地黄汤",
+      "freq": 250,
+      "pct": 18.1
+    },
+    {
+      "formula": "黄连解毒汤",
+      "freq": 196,
+      "pct": 14.2
+    },
+    {
+      "formula": "安宫牛黄丸",
+      "freq": 151,
+      "pct": 10.9
+    },
+    {
+      "formula": "普济消毒饮",
+      "freq": 121,
+      "pct": 8.7
+    },
+    {
+      "formula": "白虎加人参汤",
+      "freq": 117,
+      "pct": 8.4
+    },
+    {
+      "formula": "五味消毒饮",
+      "freq": 109,
+      "pct": 7.9
+    },
+    {
+      "formula": "竹叶石膏汤",
+      "freq": 100,
+      "pct": 7.2
+    },
+    {
+      "formula": "羚角钩藤汤",
+      "freq": 86,
+      "pct": 6.2
+    },
+    {
+      "formula": "紫雪丹",
+      "freq": 82,
+      "pct": 5.9
+    },
+    {
+      "formula": "凉膈散",
+      "freq": 80,
+      "pct": 5.8
+    }
+  ],
+  "top_herbs": [
+    {
+      "herb": "连翘",
+      "freq": 930,
+      "pct": 67.1
+    },
+    {
+      "herb": "黄芩",
+      "freq": 837,
+      "pct": 60.4
+    },
+    {
+      "herb": "黄连",
+      "freq": 779,
+      "pct": 56.2
+    },
+    {
+      "herb": "生地黄",
+      "freq": 729,
+      "pct": 52.6
+    },
+    {
+      "herb": "金银花",
+      "freq": 648,
+      "pct": 46.8
+    },
+    {
+      "herb": "牡丹皮",
+      "freq": 641,
+      "pct": 46.3
+    },
+    {
+      "herb": "赤芍",
+      "freq": 595,
+      "pct": 43.0
+    },
+    {
+      "herb": "玄参",
+      "freq": 538,
+      "pct": 38.8
+    },
+    {
+      "herb": "栀子",
+      "freq": 536,
+      "pct": 38.7
+    },
+    {
+      "herb": "知母",
+      "freq": 451,
+      "pct": 32.6
+    },
+    {
+      "herb": "水牛角",
+      "freq": 422,
+      "pct": 30.5
+    },
+    {
+      "herb": "麦冬",
+      "freq": 374,
+      "pct": 27.0
+    },
+    {
+      "herb": "生石膏",
+      "freq": 281,
+      "pct": 20.3
+    },
+    {
+      "herb": "板蓝根",
+      "freq": 267,
+      "pct": 19.3
+    },
+    {
+      "herb": "石膏",
+      "freq": 265,
+      "pct": 19.1
+    }
+  ],
+  "top_transmission_targets": [
+    {
+      "target_syndrome": "热盛动风证",
+      "freq": 144,
+      "pct": 10.4
+    },
+    {
+      "target_syndrome": "热毒内陷心包证",
+      "freq": 98,
+      "pct": 7.1
+    },
+    {
+      "target_syndrome": "热陷心包证",
+      "freq": 92,
+      "pct": 6.6
+    },
+    {
+      "target_syndrome": "内闭外脱证",
+      "freq": 79,
+      "pct": 5.7
+    },
+    {
+      "target_syndrome": "热盛动风证（肝风内动）",
+      "freq": 73,
+      "pct": 5.3
+    },
+    {
+      "target_syndrome": "热入营血证",
+      "freq": 67,
+      "pct": 4.8
+    },
+    {
+      "target_syndrome": "热盛动风（肝风内动）",
+      "freq": 50,
+      "pct": 3.6
+    },
+    {
+      "target_syndrome": "阳明腑实证",
+      "freq": 49,
+      "pct": 3.5
+    },
+    {
+      "target_syndrome": "气阴两伤证",
+      "freq": 43,
+      "pct": 3.1
+    },
+    {
+      "target_syndrome": "热极生风证（肝风内动）",
+      "freq": 38,
+      "pct": 2.7
+    }
+  ],
+  "top_confounding_syndromes": [
+    {
+      "syndrome": "阴虚火旺证",
+      "freq": 132,
+      "pct": 9.5
+    },
+    {
+      "syndrome": "阳明腑实证",
+      "freq": 80,
+      "pct": 5.8
+    },
+    {
+      "syndrome": "阳明气分热盛证（白虎汤证）",
+      "freq": 74,
+      "pct": 5.3
+    },
+    {
+      "syndrome": "热入营分证",
+      "freq": 71,
+      "pct": 5.1
+    },
+    {
+      "syndrome": "阴虚内热证",
+      "freq": 70,
+      "pct": 5.1
+    },
+    {
+      "syndrome": "阳明经证（白虎汤证）",
+      "freq": 61,
+      "pct": 4.4
+    },
+    {
+      "syndrome": "热入营血证",
+      "freq": 60,
+      "pct": 4.3
+    },
+    {
+      "syndrome": "心火亢盛证",
+      "freq": 55,
+      "pct": 4.0
+    }
+  ],
+  "top_acupoints": [
+    {
+      "acupoint": "大椎",
+      "freq": 1301,
+      "pct": 93.9
+    },
+    {
+      "acupoint": "曲池",
+      "freq": 1211,
+      "pct": 87.4
+    },
+    {
+      "acupoint": "合谷",
+      "freq": 911,
+      "pct": 65.8
+    },
+    {
+      "acupoint": "涌泉",
+      "freq": 531,
+      "pct": 38.3
+    },
+    {
+      "acupoint": "足三里",
+      "freq": 474,
+      "pct": 34.2
+    },
+    {
+      "acupoint": "耳尖",
+      "freq": 433,
+      "pct": 31.3
+    },
+    {
+      "acupoint": "肺俞",
+      "freq": 402,
+      "pct": 29.0
+    },
+    {
+      "acupoint": "内关",
+      "freq": 372,
+      "pct": 26.9
+    },
+    {
+      "acupoint": "委中",
+      "freq": 353,
+      "pct": 25.5
+    },
+    {
+      "acupoint": "少商",
+      "freq": 331,
+      "pct": 23.9
+    }
+  ]
+}
